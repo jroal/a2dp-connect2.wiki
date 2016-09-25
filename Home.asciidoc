@@ -2,7 +2,7 @@ Welcome to the a2dp-connect2 wiki!
 
 This is a simple widget (not an app) to connect/disconnect from A2DP Bluetooth sinks.  That is all it does.
 
-To use it:
+.To use it:
  . Install from Play Store
  . Pair your Bluetooth devices using Android settings
  . Turn Bluetooth ON
