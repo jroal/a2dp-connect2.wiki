@@ -6,7 +6,9 @@ This is a simple widget (not an app) to connect/disconnect from A2DP Bluetooth s
  . Install from Play Store
  . Pair your Bluetooth devices using Android settings
  . Turn Bluetooth ON
- . Place an instance of this widget on your home screen (launcher dependent on how you do this)
+ . Place an instance of this widget on your home screen (launcher dependent on how you do this).  Here is some more info on that: https://support.google.com/nexus/answer/2781850?hl=en[https://support.google.com/nexus/answer/2781850?hl=en]
  . Click it to connect a device, again to disconnect.
 
-The widget will connect if the device is currently not connected, and disconnect if the device is currently connected.  
+The widget will connect if the device is currently not connected, and disconnect if the device is currently connected. 
+
+This widget is a simple toggle.  It only connects and disconnects Bluetooth A2DP receivers.  Nothing else.     https://en.wikipedia.org/wiki/List_of_Bluetooth_profiles#Advanced_Audio_Distribution_Profile_(A2DP)[Here is some info on A2DP].  
