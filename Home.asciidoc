@@ -14,3 +14,5 @@ The widget will connect if the device is currently not connected, and disconnect
 This widget is a simple toggle.  It only connects and disconnects Bluetooth A2DP receivers.  Nothing else.     https://en.wikipedia.org/wiki/List_of_Bluetooth_profiles#Advanced_Audio_Distribution_Profile_(A2DP)[Here is some info on A2DP].  
 
 Since this is only a widget and not an app, it does not show up in your apps.  
+
+If you want to install the widget from here, you can find the APK file https://1drv.ms/f/s!AgUbpiol3wYLux6pg4EQ-ee8sGci[here].
