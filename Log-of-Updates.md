@@ -1,5 +1,6 @@
 # Updates
-## 2.0.2 
+## 2.0.2 February 24, 2019 (8)
+* Got the icon change based on connection state working (at least after connect/disconnect requests). 
 
 ## 2.0.1 February 22, 2019 (7)
 * Added service to update widget after connect/disconnect that changes the icon.  The widget change now works on Android 8. At this point there are still gaps as it only checks to is if any A22DP connection is active and that the Bluetooth device is paired.  When any A2DP connection is active, all instances of the widget switch the icon so you don't know which one connected.
